@@ -1,0 +1,23 @@
+== license-software-links ==
+Links to software related to OSS licensing
+
+* LicenseFinder: https://github.com/pivotal/LicenseFinder
+* Drat:  https://github.com/chrismattmann/drat 
+**  Example:  http://drat.dyndns.org:8080/dratviz/
+* Licensee: https://github.com/benbalter/licensee
+* TripleCheck: https://github.com/triplecheck/ - http://triplecheck.net/
+* Apache Whisker: http://creadur.apache.org/whisker/
+* Apache Rat: http://creadur.apache.org/rat/
+* Apache Tentacles: http://creadur.apache.org/tentacles/
+* Fossology: https://www.fossology.org/ + https://github.com/fossology/fossology
+* ScanCode: https://github.com/nexB/scancode-toolkit
+
+== Companies ==
+
+* veracode
+* roguewave
+* blackduck
+* palamida
+* http://fossa.io/
+* nexb
+* whitesource
