@@ -1,5 +1,10 @@
-== license-software-links ==
-Links to software related to OSS licensing
+= license-software-links =
+
+== Interesting reads ==
+
+* https://writing.kemitchell.com/2016/09/21/MIT-License-Line-by-Line.html
+
+== Links to software related to OSS licensing ==
 
 * LicenseFinder: https://github.com/pivotal/LicenseFinder
 * Drat:  https://github.com/chrismattmann/drat 
